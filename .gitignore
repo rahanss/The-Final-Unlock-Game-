@@ -1,0 +1,45 @@
+# ---- Unity generated folders (auto-regenerate, jangan di-commit) ----
+/HorrorGame/[Ll]ibrary/
+/HorrorGame/[Tt]emp/
+/HorrorGame/[Oo]bj/
+/HorrorGame/[Bb]uild/
+/HorrorGame/[Bb]uilds/
+/HorrorGame/[Ll]ogs/
+/HorrorGame/[Uu]ser[Ss]ettings/
+/HorrorGame/[Mm]emoryCaptures/
+/HorrorGame/[Rr]ecordings/
+
+# ---- Hasil build / installer ----
+/App_Installer/
+
+# ---- Asset Store / package cache ----
+/HorrorGame/[Aa]ssets/AssetStoreTools*
+/HorrorGame/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# ---- Visual Studio / Rider / VS Code ----
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Crash / profiler ----
+sysinfo.txt
+crashlytics-build.properties
+*.stackdump
